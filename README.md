@@ -349,3 +349,19 @@ Contributions are welcome! Please submit pull requests to the main repository.
 - Configurable filters and options
 - Comprehensive documentation
 
+## 📊 Dashboard Preview
+
+![PagerDuty Incident Intelligence Dashboard](dashboard-screenshot.png)
+
+## ✨ Key Features
+
+- **8 Data Sources**: incidents, users, services, schedules, escalation_policies, teams, log_entries, oncalls
+- **Incremental Sync**: Efficient data loading with checkpoint support
+- **150+ Incidents**: Real PagerDuty data ingestion
+- **Real-time Analytics**: Live dashboard with multiple visualization types
+- **Delta Lake Integration**: Optimized storage and queries
+
+## 🚀 Live Demo
+
+- [View Dashboard] https://e2-dogfood.staging.cloud.databricks.com/dashboardsv3/01f0ed6c3cd7181f82d6da6012ea28f1/published?o=6051921418418893
+- [View Workspace] https://e2-dogfood.staging.cloud.databricks.com/browse/folders/3782812667577888?o=6051921418418893
